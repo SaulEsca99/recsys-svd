@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Datos y modelo (archivos grandes — descargar con scripts/)
+data/raw/
+data/processed/
+data/splits/
+models_trained/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
+*.swp
+
+# Logs
+*.log

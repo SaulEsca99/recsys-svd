@@ -1,0 +1,27 @@
+# ── Núcleo matemático (SVD desde cero) ──────────────────────────
+numpy==1.26.4
+pandas==2.2.2          # solo para carga auxiliar de CSVs
+
+# ── Backend ──────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.1
+python-dotenv==1.0.1
+
+# ── Base de datos (opcional, Sprint 9+) ─────────────────────────
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+
+# ── Testing ──────────────────────────────────────────────────────
+pytest==8.2.0
+pytest-asyncio==0.23.7
+httpx==0.27.0
+
+# ── Calidad de código ────────────────────────────────────────────
+black==24.4.2
+ruff==0.4.4
+
+# ── Visualización (Jupyter / notebooks) ─────────────────────────
+matplotlib==3.9.0
+seaborn==0.13.2
+jupyter==1.0.0
